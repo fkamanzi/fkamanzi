@@ -16,6 +16,19 @@
 
 Eighteen years inside operator networks in Rwanda — MTN, Tigo, Airtel — on Ericsson, ZTE, Nokia and Huawei, from 2G CS core to 5G SA, IMS/VoLTE, signalling and cloud-native core. I find the first deviation, prove the cause from the trace and counters, and hand over the fix with its rollback and the checks that show it held.
 
+## 🏆 Latest builds: hackathons and open source, Nov to Dec 2026
+
+| Build | What it proves | Stack |
+|---|---|---|
+| **[Isaano RCA](https://github.com/fkamanzi/isaano-rca)** · built for Atlassian Codegeist 2026 | An AI agent that refuses to publish a root cause without cited evidence: UTC timeline, first-deviation finder, evidence lock, ten-section RCA posted to the Jira ticket | Forge · Rovo agent · MCP tools · Node tests |
+| **[towerwatch](https://github.com/fkamanzi/towerwatch-qnx)** · built for QNX Global Hackathon 2026 | Real-time power guard for telecom sites: mains failure declared 4 ms after the fault, and in the same simulated outage the site stays on air where a plain setup is down for 32 s | C · QNX 8.0 · 1 kHz timer pulse · resource manager · slog2 |
+| **[Where Did My MoMo Go?](https://github.com/fkamanzi/where-did-my-momo-go)** · built for #BuildHybridAI 2026 | Mobile-money SMS read on the device by Gemini Nano; only masked text reaches the cloud, and the model cannot invent a number | Firebase AI Logic · Gemini Nano · App Check · [live demo](https://where-did-my-momo-go.web.app) |
+| **[SectorMap](https://github.com/fkamanzi/SectorMap)** | Cell list to sector map with PCI and neighbour checks: 100,000 cells checked in seconds, exports to QGIS, MapInfo and Google Earth | MapLibre · GDAL-verified exports · [run it](https://fkamanzi.github.io/SectorMap/) |
+
+**What I build:** AI agents and MCP tools that cite evidence and refuse to guess · real-time and embedded control for critical sites · privacy-first on-device AI · browser tools that keep the data on the user's machine.
+
+**Open to:** senior 5G core, IMS and solutions-architect roles (remote or across Africa) · consulting on RCA, vendor escalations and site energy · hackathon teams on AI-agent security, telecom and infrastructure.
+
 Everything below runs **in your browser**. The file never leaves your machine. Press *Sample* to see the verdict, then try your own file with a 3-day trial code.
 
 ## 📡 Telecom tools — try them now
@@ -60,6 +73,7 @@ Full catalogue: **[fkamanzi.github.io/telco-portfolio/tools](https://fkamanzi.gi
 | Diesel sites, battery failures, a climate-finance proposal | Measured site-energy baseline and MRV your funder can check |
 | A team moving to 5G SA | Hands-on build-it, break-it, fix-it 5G core training |
 | A recurring analysis your engineers do by hand | A browser tool built for your data, like the 36 above |
+| An AI agent or automation your team must be able to trust | Evidence-locked agents and MCP tools with tests, like Isaano RCA |
 
 **Start:** send one trace, alarm export or KPI file to **[fkamanzi@gmail.com](mailto:fkamanzi@gmail.com?subject=Root%20cause%20request)** or **[WhatsApp](https://wa.me/250788312423?text=Muraho%20Frutos.%20I%20have%20a%20network%20issue%20to%20look%20at.)**. You get the scope and a fixed price before any work starts.
 
