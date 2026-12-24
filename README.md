@@ -12,13 +12,13 @@
 
 **[SAANO AI Networks](https://saano-io.pages.dev/)** (SAANO AI NETWORKS LTD, Kigali, Rwanda) is the company behind **Isaano**, an evidence-locked root-cause engine, and 36 browser tools for operators, banks, utilities and public services. Founder **Frutos Kamanzi** spent 18+ years inside MTN, Tigo and Airtel networks in Rwanda, mainly on ZTE and Ericsson, with Nokia in managed services and Huawei alongside, from 2G CS core to 5G SA, IMS/VoLTE and signalling.
 
-> ⭐ **Found something useful here? [Star SectorMap](https://github.com/fkamanzi/SectorMap)**, the free cell-list-to-sector-map tool. One click helps other RF engineers find it.
+> If a tool here saves you time, **[star SectorMap](https://github.com/fkamanzi/SectorMap)**, the free cell-list-to-sector-map tool, so other RF engineers can find it.
 
 <img src="case.svg" alt="One case, three days: send one file; day 1 first deviation, day 2 cause proven, day 3 written report with fix, rollback and checks. RWF 1,500,000 or USD 1,000." width="100%">
 
 **[Fixed prices](https://saano-io.pages.dev/#prices):** root cause in 3 days RWF 1,500,000 (USD 1,000) · VoLTE and 3G switch-off pilot RWF 2,500,000 (USD 1,700) · energy baseline and MRV RWF 5,000,000 (USD 3,300) · 5G hands-on training RWF 2,000,000 (USD 1,300). Full toolkit RWF 300,000 a month in Rwanda, USD 200 outside, after a free 3-day trial code. [Field answers](https://saano-io.pages.dev/answers/) on VoLTE, EPS fallback, 5G registration and the 3G switch-off. Book: [The Evidence-Locked Telecom RCA Field Guide](https://leanpub.com/telecom-rca-field-guide) on Leanpub.
 
-## 🏆 Latest builds: hackathons and open source, Nov to Dec 2026
+## Latest builds, Nov to Dec 2026
 
 | Build | What it proves | Stack |
 |---|---|---|
@@ -31,13 +31,11 @@
 
 **Frutos is open to:** senior 5G core, IMS and solutions-architect roles (remote or across Africa) · consulting on RCA, vendor escalations and site energy · hackathon teams on AI-agent security, telecom and infrastructure.
 
-<img src="stats.svg" alt="36 browser tools, 18+ years in live operator networks, 2G to 5G SA, written root cause in 3 days" width="100%">
-
-## 📡 Try the tools now: they run in your browser
+## Tools that run in your browser
 
 | Tool | What you get | Open |
 |---|---|---|
-| **kget → Excel** | Ericsson kget dump to a clean workbook, one sheet per MO class, nothing dropped silently | [Run it](https://fkamanzi.github.io/kget2xlsx/) · [⭐ repo](https://github.com/fkamanzi/kget2xlsx) |
+| **kget → Excel** | Ericsson kget dump to a clean workbook, one sheet per MO class, nothing dropped silently | [Run it](https://fkamanzi.github.io/kget2xlsx/) · [repo](https://github.com/fkamanzi/kget2xlsx) |
 | **PUSCH Power** | Ericsson NR UL/DL power from AMOS printouts: TS 38.213 uplink budget, EPRE chain, AMOS change with read-back and rollback | [Run it](https://saano-io.pages.dev/tools/pusch-power/) |
 | **VoNR Loss** | VoNR DL/UL packet loss per cell from PDCP QoS counters or TS 28.552, with 95 % intervals and an XLSX report | [Run it](https://saano-io.pages.dev/tools/vonr-loss/) |
 | **Site Check** | Nokia LTE/GSM: feature switches gone off against a healthy site, 4G loss after USSD, SDCCH/CCCH shortage | [Run it](https://saano-io.pages.dev/tools/site-check/) |
@@ -50,7 +48,7 @@
 <img src="domains.svg" alt="36 tools by domain: telecom 9, public services 7, banking and insurance 6, fraud and revenue 6, energy 5, ERP 3" width="100%">
 
 <details>
-<summary><b>All other sectors — payments, banking, insurance, utilities, transport, ERP (27 tools)</b></summary>
+<summary><b>All other sectors: payments, banking, insurance, utilities, transport, ERP (27 tools)</b></summary>
 
 | Sector | Tools |
 |---|---|
@@ -64,13 +62,11 @@
 Full catalogue: **[saano-io.pages.dev/tools](https://saano-io.pages.dev/tools/)**
 </details>
 
-<a href="mailto:fkamanzi@gmail.com?subject=Root%20cause%20request"><img src="rca.svg" alt="Send the log, get a written root cause with the fix in 3 days" width="100%"></a>
-
-## 🤝 Hire SAANO
+## Hire SAANO
 
 | You have | SAANO delivers |
 |---|---|
-| An attach, VoLTE, session or handover failure nobody can close | Written root cause with first deviation, cause value, fix, rollback and verification — **3 days** |
+| An attach, VoLTE, session or handover failure nobody can close | Written root cause with first deviation, cause value, fix, rollback and verification, in **3 days** |
 | A vendor escalation, RFP or due-diligence question | Vendor-neutral second opinion, deepest on ZTE and Ericsson, with Nokia and Huawei experience |
 | Diesel sites, battery failures, a climate-finance proposal | Measured site-energy baseline and MRV your funder can check |
 | A team moving to 5G SA | Hands-on build-it, break-it, fix-it 5G core training |
