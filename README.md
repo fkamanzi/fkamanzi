@@ -4,7 +4,7 @@
   <a href="https://saano-io.pages.dev/"><img src="https://img.shields.io/badge/SAANO-Visit%20the%20site-F5A623?style=for-the-badge&labelColor=0B1426" alt="Visit the SAANO site"></a>
   <a href="https://saano-io.pages.dev/#prices"><img src="https://img.shields.io/badge/Prices-Fixed%2C%20agreed%20first-4FC3F7?style=for-the-badge&labelColor=0B1426" alt="Fixed prices"></a>
   <a href="https://wa.me/250788312423?text=Muraho%20Frutos.%20I%20saw%20SAANO%20on%20GitHub%20and%20have%20a%20network%20issue%20to%20look%20at."><img src="https://img.shields.io/badge/WhatsApp-Start%20a%20case-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=0B1426" alt="WhatsApp"></a>
-  <a href="mailto:fkamanzi@gmail.com?subject=Root%20cause%20request"><img src="https://img.shields.io/badge/Email-Send%20a%20trace-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B1426" alt="Email"></a>
+  <a href="mailto:saanoainetworks@gmail.com?subject=Root%20cause%20request"><img src="https://img.shields.io/badge/Email-Send%20a%20trace-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B1426" alt="Email"></a>
   <a href="https://www.linkedin.com/company/saano-ai-networks/"><img src="https://img.shields.io/badge/LinkedIn-SAANO%20AI%20Networks-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B1426" alt="SAANO on LinkedIn"></a>
 </p>
 
@@ -73,7 +73,7 @@ Full catalogue: **[saano-io.pages.dev/tools](https://saano-io.pages.dev/tools/)*
 | A recurring analysis your engineers do by hand | A browser tool built for your data, like the 36 above |
 | An AI agent or automation your team must be able to trust | Evidence-locked agents and MCP tools with tests, like Isaano RCA |
 
-**Start:** send one trace, alarm export or KPI file to **[fkamanzi@gmail.com](mailto:fkamanzi@gmail.com?subject=Root%20cause%20request)** or **[WhatsApp](https://wa.me/250788312423?text=Muraho%20Frutos.%20I%20have%20a%20network%20issue%20to%20look%20at.)**. You get the scope and a fixed price before any work starts.
+**Start:** send one trace, alarm export or KPI file to **[saanoainetworks@gmail.com](mailto:saanoainetworks@gmail.com?subject=Root%20cause%20request)** or **[WhatsApp](https://wa.me/250788312423?text=Muraho%20Frutos.%20I%20have%20a%20network%20issue%20to%20look%20at.)**. You get the scope and a fixed price before any work starts.
 
 ---
 
