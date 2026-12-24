@@ -12,7 +12,7 @@
 
 **[SAANO AI Networks](https://saano-io.pages.dev/)** (SAANO AI NETWORKS LTD, Kigali, Rwanda) is the company behind **Isaano**, an evidence-locked root-cause engine, and 36 browser tools for operators, banks, utilities and public services. Founder **Frutos Kamanzi** spent 18+ years inside MTN, Tigo and Airtel networks in Rwanda, mainly on ZTE and Ericsson, with Nokia in managed services and Huawei alongside, from 2G CS core to 5G SA, IMS/VoLTE and signalling.
 
-> If a tool here saves you time, **[star SectorMap](https://github.com/fkamanzi/SectorMap)**, the free cell-list-to-sector-map tool, so other RF engineers can find it.
+> If a tool here saves you time, **[star SectorMap](https://github.com/saano-io/SectorMap)**, the free cell-list-to-sector-map tool, so other RF engineers can find it.
 
 <img src="case.svg" alt="One case, three days: send one file; day 1 first deviation, day 2 cause proven, day 3 written report with fix, rollback and checks. RWF 1,500,000 or USD 1,000." width="100%">
 
@@ -22,10 +22,10 @@
 
 | Build | What it proves | Stack |
 |---|---|---|
-| **[Isaano RCA](https://github.com/fkamanzi/isaano-rca)** · built for Atlassian Codegeist 2026 | An AI agent that refuses to publish a root cause without cited evidence: UTC timeline, first-deviation finder, evidence lock, ten-section RCA posted to the Jira ticket | Forge · Rovo agent · MCP tools · Node tests |
-| **[towerwatch](https://github.com/fkamanzi/towerwatch-qnx)** · built for QNX Global Hackathon 2026 | Real-time power guard for telecom sites: mains failure declared 4 ms after the fault, and in the same simulated outage the site stays on air where a plain setup is down for 32 s | C · QNX 8.0 · 1 kHz timer pulse · resource manager · slog2 |
-| **[Where Did My MoMo Go?](https://github.com/fkamanzi/where-did-my-momo-go)** · built for #BuildHybridAI 2026 | Mobile-money SMS read on the device by Gemini Nano; only masked text reaches the cloud, and the model cannot invent a number | Firebase AI Logic · Gemini Nano · App Check · [live demo](https://where-did-my-momo-go.web.app) |
-| **[SectorMap](https://github.com/fkamanzi/SectorMap)** | Cell list to sector map with PCI and neighbour checks: 100,000 cells checked in seconds, exports to QGIS, MapInfo and Google Earth | MapLibre · GDAL-verified exports · [run it](https://fkamanzi.github.io/SectorMap/) |
+| **[Isaano RCA](https://github.com/saano-io/isaano-rca)** · built for Atlassian Codegeist 2026 | An AI agent that refuses to publish a root cause without cited evidence: UTC timeline, first-deviation finder, evidence lock, ten-section RCA posted to the Jira ticket | Forge · Rovo agent · MCP tools · Node tests |
+| **[towerwatch](https://github.com/saano-io/towerwatch-qnx)** · built for QNX Global Hackathon 2026 | Real-time power guard for telecom sites: mains failure declared 4 ms after the fault, and in the same simulated outage the site stays on air where a plain setup is down for 32 s | C · QNX 8.0 · 1 kHz timer pulse · resource manager · slog2 |
+| **[Where Did My MoMo Go?](https://github.com/saano-io/where-did-my-momo-go)** · built for #BuildHybridAI 2026 | Mobile-money SMS read on the device by Gemini Nano; only masked text reaches the cloud, and the model cannot invent a number | Firebase AI Logic · Gemini Nano · App Check · [live demo](https://where-did-my-momo-go.web.app) |
+| **[SectorMap](https://github.com/saano-io/SectorMap)** | Cell list to sector map with PCI and neighbour checks: 100,000 cells checked in seconds, exports to QGIS, MapInfo and Google Earth | MapLibre · GDAL-verified exports · [run it](https://saano-io.github.io/SectorMap/) |
 
 **What SAANO builds:** AI agents and MCP tools that cite evidence and refuse to guess · real-time and embedded control for critical sites · privacy-first on-device AI · browser tools that keep the data on the user's machine.
 
@@ -35,7 +35,7 @@
 
 | Tool | What you get | Open |
 |---|---|---|
-| **kget → Excel** | Ericsson kget dump to a clean workbook, one sheet per MO class, nothing dropped silently | [Run it](https://fkamanzi.github.io/kget2xlsx/) · [repo](https://github.com/fkamanzi/kget2xlsx) |
+| **kget → Excel** | Ericsson kget dump to a clean workbook, one sheet per MO class, nothing dropped silently | [Run it](https://saano-io.github.io/kget2xlsx/) · [repo](https://github.com/saano-io/kget2xlsx) |
 | **PUSCH Power** | Ericsson NR UL/DL power from AMOS printouts: TS 38.213 uplink budget, EPRE chain, AMOS change with read-back and rollback | [Run it](https://saano-io.pages.dev/tools/pusch-power/) |
 | **VoNR Loss** | VoNR DL/UL packet loss per cell from PDCP QoS counters or TS 28.552, with 95 % intervals and an XLSX report | [Run it](https://saano-io.pages.dev/tools/vonr-loss/) |
 | **Site Check** | Nokia LTE/GSM: feature switches gone off against a healthy site, 4G loss after USSD, SDCCH/CCCH shortage | [Run it](https://saano-io.pages.dev/tools/site-check/) |
