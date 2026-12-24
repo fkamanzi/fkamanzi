@@ -1,20 +1,22 @@
-<a href="https://fkamanzi.github.io/telco-portfolio/"><img src="hero.svg" alt="Frutos Kamanzi — evidence to root cause across device, radio, transport, core, services and interconnect" width="100%"></a>
+<a href="https://saano-io.pages.dev/"><img src="hero.svg" alt="SAANO AI Networks: evidence-locked root cause for mobile networks. Founder Frutos Kamanzi." width="100%"></a>
 
 <p align="center">
-  <a href="https://github.com/fkamanzi?tab=repositories"><img src="https://img.shields.io/github/stars/fkamanzi?affiliations=OWNER&style=for-the-badge&logo=github&label=Total%20stars&color=F5A623&labelColor=0B1426" alt="Total stars"></a>
-  <a href="https://github.com/fkamanzi?tab=followers"><img src="https://img.shields.io/github/followers/fkamanzi?style=for-the-badge&logo=github&label=Followers&color=4FC3F7&labelColor=0B1426" alt="Followers"></a>
-  <a href="https://www.linkedin.com/in/frutos-kamanzi"><img src="https://img.shields.io/badge/LinkedIn-Frutos%20Kamanzi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B1426" alt="LinkedIn"></a>
-  <a href="https://wa.me/250788312423?text=Muraho%20Frutos.%20I%20saw%20your%20GitHub%20and%20would%20like%20a%203-day%20trial%20code."><img src="https://img.shields.io/badge/WhatsApp-Trial%20code-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=0B1426" alt="WhatsApp"></a>
+  <a href="https://saano-io.pages.dev/"><img src="https://img.shields.io/badge/SAANO-Visit%20the%20site-F5A623?style=for-the-badge&labelColor=0B1426" alt="Visit the SAANO site"></a>
+  <a href="https://saano-io.pages.dev/#prices"><img src="https://img.shields.io/badge/Prices-Fixed%2C%20agreed%20first-4FC3F7?style=for-the-badge&labelColor=0B1426" alt="Fixed prices"></a>
+  <a href="https://wa.me/250788312423?text=Muraho%20Frutos.%20I%20saw%20SAANO%20on%20GitHub%20and%20have%20a%20network%20issue%20to%20look%20at."><img src="https://img.shields.io/badge/WhatsApp-Start%20a%20case-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=0B1426" alt="WhatsApp"></a>
   <a href="mailto:fkamanzi@gmail.com?subject=Root%20cause%20request"><img src="https://img.shields.io/badge/Email-Send%20a%20trace-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B1426" alt="Email"></a>
+  <a href="https://www.linkedin.com/company/saano-ai-networks/"><img src="https://img.shields.io/badge/LinkedIn-SAANO%20AI%20Networks-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B1426" alt="SAANO on LinkedIn"></a>
 </p>
 
-**Founder of [SAANO AI Networks](https://fkamanzi.github.io/telco-portfolio/)** (SAANO AI NETWORKS LTD, Kigali, Rwanda): the company behind **Isaano**, an evidence-locked root-cause engine, and the tools below. [Field answers](https://fkamanzi.github.io/telco-portfolio/answers/) on VoLTE, EPS fallback, 5G registration and the 3G switch-off. Follow [SAANO AI Networks on LinkedIn](https://www.linkedin.com/company/saano-ai-networks/). Book: [The Evidence-Locked Telecom RCA Field Guide](https://leanpub.com/telecom-rca-field-guide) on Leanpub (join the list for its release). Full toolkit: RWF 300,000 a month in Rwanda, USD 200 outside, after a free 3-day trial code. [Fixed prices](https://fkamanzi.github.io/telco-portfolio/#prices): root cause in 3 days RWF 1,500,000 (USD 1,000), VoLTE and 3G switch-off pilot RWF 2,500,000 (USD 1,700), energy baseline and MRV RWF 5,000,000 (USD 3,300), 5G hands-on training RWF 2,000,000 (USD 1,300).
+### SAANO finds where your network broke first, proves why, and hands you the fix
 
-<img src="stats.svg" alt="36 browser tools, 18+ years in live operator networks, 2G to 5G SA, written root cause in 3 days" width="100%">
+**[SAANO AI Networks](https://saano-io.pages.dev/)** (SAANO AI NETWORKS LTD, Kigali, Rwanda) is the company behind **Isaano**, an evidence-locked root-cause engine, and 36 browser tools for operators, banks, utilities and public services. Founder **Frutos Kamanzi** spent 18+ years inside MTN, Tigo and Airtel networks in Rwanda, on Ericsson, ZTE, Nokia and Huawei, from 2G CS core to 5G SA, IMS/VoLTE and signalling.
 
-### I fix networks that vendors and NOCs have stopped explaining
+> ⭐ **Found something useful here? [Star SectorMap](https://github.com/fkamanzi/SectorMap)**, the free cell-list-to-sector-map tool. One click helps other RF engineers find it.
 
-Eighteen years inside operator networks in Rwanda — MTN, Tigo, Airtel — on Ericsson, ZTE, Nokia and Huawei, from 2G CS core to 5G SA, IMS/VoLTE, signalling and cloud-native core. I find the first deviation, prove the cause from the trace and counters, and hand over the fix with its rollback and the checks that show it held.
+<img src="case.svg" alt="One case, three days: send one file; day 1 first deviation, day 2 cause proven, day 3 written report with fix, rollback and checks. RWF 1,500,000 or USD 1,000." width="100%">
+
+**[Fixed prices](https://saano-io.pages.dev/#prices):** root cause in 3 days RWF 1,500,000 (USD 1,000) · VoLTE and 3G switch-off pilot RWF 2,500,000 (USD 1,700) · energy baseline and MRV RWF 5,000,000 (USD 3,300) · 5G hands-on training RWF 2,000,000 (USD 1,300). Full toolkit RWF 300,000 a month in Rwanda, USD 200 outside, after a free 3-day trial code. [Field answers](https://saano-io.pages.dev/answers/) on VoLTE, EPS fallback, 5G registration and the 3G switch-off. Book: [The Evidence-Locked Telecom RCA Field Guide](https://leanpub.com/telecom-rca-field-guide) on Leanpub.
 
 ## 🏆 Latest builds: hackathons and open source, Nov to Dec 2026
 
@@ -25,25 +27,25 @@ Eighteen years inside operator networks in Rwanda — MTN, Tigo, Airtel — on E
 | **[Where Did My MoMo Go?](https://github.com/fkamanzi/where-did-my-momo-go)** · built for #BuildHybridAI 2026 | Mobile-money SMS read on the device by Gemini Nano; only masked text reaches the cloud, and the model cannot invent a number | Firebase AI Logic · Gemini Nano · App Check · [live demo](https://where-did-my-momo-go.web.app) |
 | **[SectorMap](https://github.com/fkamanzi/SectorMap)** | Cell list to sector map with PCI and neighbour checks: 100,000 cells checked in seconds, exports to QGIS, MapInfo and Google Earth | MapLibre · GDAL-verified exports · [run it](https://fkamanzi.github.io/SectorMap/) |
 
-**What I build:** AI agents and MCP tools that cite evidence and refuse to guess · real-time and embedded control for critical sites · privacy-first on-device AI · browser tools that keep the data on the user's machine.
+**What SAANO builds:** AI agents and MCP tools that cite evidence and refuse to guess · real-time and embedded control for critical sites · privacy-first on-device AI · browser tools that keep the data on the user's machine.
 
-**Open to:** senior 5G core, IMS and solutions-architect roles (remote or across Africa) · consulting on RCA, vendor escalations and site energy · hackathon teams on AI-agent security, telecom and infrastructure.
+**Frutos is open to:** senior 5G core, IMS and solutions-architect roles (remote or across Africa) · consulting on RCA, vendor escalations and site energy · hackathon teams on AI-agent security, telecom and infrastructure.
 
-Everything below runs **in your browser**. The file never leaves your machine. Press *Sample* to see the verdict, then try your own file with a 3-day trial code.
+<img src="stats.svg" alt="36 browser tools, 18+ years in live operator networks, 2G to 5G SA, written root cause in 3 days" width="100%">
 
-## 📡 Telecom tools — try them now
+## 📡 Try the tools now: they run in your browser
 
 | Tool | What you get | Open |
 |---|---|---|
 | **kget → Excel** | Ericsson kget dump to a clean workbook, one sheet per MO class, nothing dropped silently | [Run it](https://fkamanzi.github.io/kget2xlsx/) · [⭐ repo](https://github.com/fkamanzi/kget2xlsx) |
-| **PUSCH Power** | Ericsson NR UL/DL power from AMOS printouts: TS 38.213 uplink budget, EPRE chain, AMOS change with read-back and rollback | [Run it](https://fkamanzi.github.io/telco-portfolio/tools/pusch-power/) |
-| **VoNR Loss** | VoNR DL/UL packet loss per cell from PDCP QoS counters or TS 28.552, with 95 % intervals and an XLSX report | [Run it](https://fkamanzi.github.io/telco-portfolio/tools/vonr-loss/) |
-| **Site Check** | Nokia LTE/GSM: feature switches gone off against a healthy site, 4G loss after USSD, SDCCH/CCCH shortage | [Run it](https://fkamanzi.github.io/telco-portfolio/tools/site-check/) |
-| **Signalling Cause Decoder** | SIP, Q.850, Diameter, GTPv2 and 5GMM causes decoded, ranked, with the first place to look | [Run it](https://fkamanzi.github.io/telco-portfolio/tools/cause-decoder/) |
-| **SIM-Box Finder** | Bypassed routes, SIM-box lines to bar, their cells and the termination revenue at risk | [Run it](https://fkamanzi.github.io/telco-portfolio/tools/sim-box-finder/) |
-| **3G Switch-off Readiness** | VoLTE readiness and 3G-only devices by area against the switch-off date | [Run it](https://fkamanzi.github.io/telco-portfolio/tools/sunset-readiness/) |
-| **QoS Return Check** | Monthly QoS return checked KPI by KPI before filing, with the francs at stake | [Run it](https://fkamanzi.github.io/telco-portfolio/tools/qos-return/) |
-| **Site Energy Baseline** | Measured energy and emissions baseline per site, fuel-loss sites flagged | [Run it](https://fkamanzi.github.io/telco-portfolio/tools/site-energy/) |
+| **PUSCH Power** | Ericsson NR UL/DL power from AMOS printouts: TS 38.213 uplink budget, EPRE chain, AMOS change with read-back and rollback | [Run it](https://saano-io.pages.dev/tools/pusch-power/) |
+| **VoNR Loss** | VoNR DL/UL packet loss per cell from PDCP QoS counters or TS 28.552, with 95 % intervals and an XLSX report | [Run it](https://saano-io.pages.dev/tools/vonr-loss/) |
+| **Site Check** | Nokia LTE/GSM: feature switches gone off against a healthy site, 4G loss after USSD, SDCCH/CCCH shortage | [Run it](https://saano-io.pages.dev/tools/site-check/) |
+| **Signalling Cause Decoder** | SIP, Q.850, Diameter, GTPv2 and 5GMM causes decoded, ranked, with the first place to look | [Run it](https://saano-io.pages.dev/tools/cause-decoder/) |
+| **SIM-Box Finder** | Bypassed routes, SIM-box lines to bar, their cells and the termination revenue at risk | [Run it](https://saano-io.pages.dev/tools/sim-box-finder/) |
+| **3G Switch-off Readiness** | VoLTE readiness and 3G-only devices by area against the switch-off date | [Run it](https://saano-io.pages.dev/tools/sunset-readiness/) |
+| **QoS Return Check** | Monthly QoS return checked KPI by KPI before filing, with the francs at stake | [Run it](https://saano-io.pages.dev/tools/qos-return/) |
+| **Site Energy Baseline** | Measured energy and emissions baseline per site, fuel-loss sites flagged | [Run it](https://saano-io.pages.dev/tools/site-energy/) |
 
 <img src="domains.svg" alt="36 tools by domain: telecom 9, public services 7, banking and insurance 6, fraud and revenue 6, energy 5, ERP 3" width="100%">
 
@@ -52,21 +54,21 @@ Everything below runs **in your browser**. The file never leaves your machine. P
 
 | Sector | Tools |
 |---|---|
-| Fraud & revenue | [Payment Failure Decoder](https://fkamanzi.github.io/telco-portfolio/tools/payment-decoder/) · [Collections Reconciler](https://fkamanzi.github.io/telco-portfolio/tools/reconciler/) · [Settlement Checker](https://fkamanzi.github.io/telco-portfolio/tools/settlement/) · [SIM-Swap Risk Window](https://fkamanzi.github.io/telco-portfolio/tools/sim-swap-window/) · [International Bypass Lens](https://fkamanzi.github.io/telco-portfolio/tools/bypass-lens/) |
-| Telecom quality | [OTP & SMS Delivery Lens](https://fkamanzi.github.io/telco-portfolio/tools/otp-lens/) · [Channel Journey X-ray](https://fkamanzi.github.io/telco-portfolio/tools/channel-xray/) · [3G Device Census](https://fkamanzi.github.io/telco-portfolio/tools/device-census/) |
-| Banking & insurance | [Portfolio at Risk](https://fkamanzi.github.io/telco-portfolio/tools/par-lens/) · [Agent Float](https://fkamanzi.github.io/telco-portfolio/tools/agent-float/) · [ATM Uptime](https://fkamanzi.github.io/telco-portfolio/tools/atm-uptime/) · [Claims Red-Flag Scanner](https://fkamanzi.github.io/telco-portfolio/tools/claims-flags/) · [Motor Loss Ratio](https://fkamanzi.github.io/telco-portfolio/tools/loss-ratio/) · [Billing Collection](https://fkamanzi.github.io/telco-portfolio/tools/collection-rate/) |
-| Energy & power | [Backup Autonomy](https://fkamanzi.github.io/telco-portfolio/tools/backup-autonomy/) · [Power Reliability Index (IEEE 1366)](https://fkamanzi.github.io/telco-portfolio/tools/power-reliability/) · [Data Centre PUE](https://fkamanzi.github.io/telco-portfolio/tools/pue-lens/) · [Meter Loss Finder](https://fkamanzi.github.io/telco-portfolio/tools/meter-loss/) |
-| Public services & transport | [Link SLA Auditor](https://fkamanzi.github.io/telco-portfolio/tools/link-sla/) · [API & App Health](https://fkamanzi.github.io/telco-portfolio/tools/api-health/) · [Bus On-Time](https://fkamanzi.github.io/telco-portfolio/tools/bus-ontime/) · [Fleet Fuel Leak Finder](https://fkamanzi.github.io/telco-portfolio/tools/fleet-fuel/) · [Water Loss Balance](https://fkamanzi.github.io/telco-portfolio/tools/water-balance/) · [Turnaround & Backlog](https://fkamanzi.github.io/telco-portfolio/tools/turnaround/) · [Contact Centre Staffing](https://fkamanzi.github.io/telco-portfolio/tools/staffing-lens/) |
-| ERP & e-invoicing | [Deal Sizer](https://fkamanzi.github.io/telco-portfolio/tools/deal-sizer/) · [Fiscal Check (EBM · eTIMS · EFRIS)](https://fkamanzi.github.io/telco-portfolio/tools/fiscal-check/) · [Import Guard](https://fkamanzi.github.io/telco-portfolio/tools/import-guard/) |
+| Fraud & revenue | [Payment Failure Decoder](https://saano-io.pages.dev/tools/payment-decoder/) · [Collections Reconciler](https://saano-io.pages.dev/tools/reconciler/) · [Settlement Checker](https://saano-io.pages.dev/tools/settlement/) · [SIM-Swap Risk Window](https://saano-io.pages.dev/tools/sim-swap-window/) · [International Bypass Lens](https://saano-io.pages.dev/tools/bypass-lens/) |
+| Telecom quality | [OTP & SMS Delivery Lens](https://saano-io.pages.dev/tools/otp-lens/) · [Channel Journey X-ray](https://saano-io.pages.dev/tools/channel-xray/) · [3G Device Census](https://saano-io.pages.dev/tools/device-census/) |
+| Banking & insurance | [Portfolio at Risk](https://saano-io.pages.dev/tools/par-lens/) · [Agent Float](https://saano-io.pages.dev/tools/agent-float/) · [ATM Uptime](https://saano-io.pages.dev/tools/atm-uptime/) · [Claims Red-Flag Scanner](https://saano-io.pages.dev/tools/claims-flags/) · [Motor Loss Ratio](https://saano-io.pages.dev/tools/loss-ratio/) · [Billing Collection](https://saano-io.pages.dev/tools/collection-rate/) |
+| Energy & power | [Backup Autonomy](https://saano-io.pages.dev/tools/backup-autonomy/) · [Power Reliability Index (IEEE 1366)](https://saano-io.pages.dev/tools/power-reliability/) · [Data Centre PUE](https://saano-io.pages.dev/tools/pue-lens/) · [Meter Loss Finder](https://saano-io.pages.dev/tools/meter-loss/) |
+| Public services & transport | [Link SLA Auditor](https://saano-io.pages.dev/tools/link-sla/) · [API & App Health](https://saano-io.pages.dev/tools/api-health/) · [Bus On-Time](https://saano-io.pages.dev/tools/bus-ontime/) · [Fleet Fuel Leak Finder](https://saano-io.pages.dev/tools/fleet-fuel/) · [Water Loss Balance](https://saano-io.pages.dev/tools/water-balance/) · [Turnaround & Backlog](https://saano-io.pages.dev/tools/turnaround/) · [Contact Centre Staffing](https://saano-io.pages.dev/tools/staffing-lens/) |
+| ERP & e-invoicing | [Deal Sizer](https://saano-io.pages.dev/tools/deal-sizer/) · [Fiscal Check (EBM · eTIMS · EFRIS)](https://saano-io.pages.dev/tools/fiscal-check/) · [Import Guard](https://saano-io.pages.dev/tools/import-guard/) |
 
-Full catalogue: **[fkamanzi.github.io/telco-portfolio/tools](https://fkamanzi.github.io/telco-portfolio/tools/)**
+Full catalogue: **[saano-io.pages.dev/tools](https://saano-io.pages.dev/tools/)**
 </details>
 
 <a href="mailto:fkamanzi@gmail.com?subject=Root%20cause%20request"><img src="rca.svg" alt="Send the log, get a written root cause with the fix in 3 days" width="100%"></a>
 
-## 🤝 Work with me
+## 🤝 Hire SAANO
 
-| You have | I deliver |
+| You have | SAANO delivers |
 |---|---|
 | An attach, VoLTE, session or handover failure nobody can close | Written root cause with first deviation, cause value, fix, rollback and verification — **3 days** |
 | A vendor escalation, RFP or due-diligence question | Vendor-neutral second opinion across Ericsson, ZTE, Nokia and Huawei |
@@ -77,14 +79,6 @@ Full catalogue: **[fkamanzi.github.io/telco-portfolio/tools](https://fkamanzi.gi
 
 **Start:** send one trace, alarm export or KPI file to **[fkamanzi@gmail.com](mailto:fkamanzi@gmail.com?subject=Root%20cause%20request)** or **[WhatsApp](https://wa.me/250788312423?text=Muraho%20Frutos.%20I%20have%20a%20network%20issue%20to%20look%20at.)**. You get the scope and a fixed price before any work starts.
 
-## ⭐ Star growth
-
-<a href="https://star-history.com/#fkamanzi/telco-portfolio&fkamanzi/kget2xlsx&Date">
-  <img src="https://api.star-history.com/svg?repos=fkamanzi/telco-portfolio,fkamanzi/kget2xlsx&type=Date&theme=dark" alt="Star history" width="100%">
-</a>
-
-If a tool saved you an hour, **[star telco-portfolio](https://github.com/fkamanzi/telco-portfolio)** — new tools land there first and starring is how you hear about them.
-
 ---
 
-<sub>Kigali, Rwanda · English · Français · Kiswahili · Kinyarwanda · Remote and on-site across Africa<br>Prepared by Frutos Kamanzi · Founder, SAANO AI NETWORKS</sub>
+<sub>SAANO AI NETWORKS LTD · Kigali, Rwanda · English · Français · Kiswahili · Kinyarwanda · Remote and on-site across Africa<br>Founder: Frutos Kamanzi</sub>
