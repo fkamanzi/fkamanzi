@@ -10,7 +10,7 @@
 
 ### SAANO finds where your network broke first, proves why, and hands you the fix
 
-**[SAANO AI Networks](https://saano-io.pages.dev/)** (SAANO AI NETWORKS LTD, Kigali, Rwanda) is the company behind **Isaano**, an evidence-locked root-cause engine, and 36 browser tools for operators, banks, utilities and public services. Founder **Frutos Kamanzi** spent 18+ years inside MTN, Tigo and Airtel networks in Rwanda, on Ericsson, ZTE, Nokia and Huawei, from 2G CS core to 5G SA, IMS/VoLTE and signalling.
+**[SAANO AI Networks](https://saano-io.pages.dev/)** (SAANO AI NETWORKS LTD, Kigali, Rwanda) is the company behind **Isaano**, an evidence-locked root-cause engine, and 36 browser tools for operators, banks, utilities and public services. Founder **Frutos Kamanzi** spent 18+ years inside MTN, Tigo and Airtel networks in Rwanda, mainly on ZTE and Ericsson, with Nokia in managed services and Huawei alongside, from 2G CS core to 5G SA, IMS/VoLTE and signalling.
 
 > ⭐ **Found something useful here? [Star SectorMap](https://github.com/fkamanzi/SectorMap)**, the free cell-list-to-sector-map tool. One click helps other RF engineers find it.
 
@@ -71,7 +71,7 @@ Full catalogue: **[saano-io.pages.dev/tools](https://saano-io.pages.dev/tools/)*
 | You have | SAANO delivers |
 |---|---|
 | An attach, VoLTE, session or handover failure nobody can close | Written root cause with first deviation, cause value, fix, rollback and verification — **3 days** |
-| A vendor escalation, RFP or due-diligence question | Vendor-neutral second opinion across Ericsson, ZTE, Nokia and Huawei |
+| A vendor escalation, RFP or due-diligence question | Vendor-neutral second opinion, deepest on ZTE and Ericsson, with Nokia and Huawei experience |
 | Diesel sites, battery failures, a climate-finance proposal | Measured site-energy baseline and MRV your funder can check |
 | A team moving to 5G SA | Hands-on build-it, break-it, fix-it 5G core training |
 | A recurring analysis your engineers do by hand | A browser tool built for your data, like the 36 above |
