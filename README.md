@@ -1,4 +1,4 @@
-<a href="https://saano-io.pages.dev/"><img src="hero.svg" alt="SAANO AI Networks: evidence-locked root cause for mobile networks. Founder Frutos Kamanzi." width="100%"></a>
+<a href="https://saano-io.pages.dev/"><img src="hero-festive.svg" alt="SAANO AI Networks: evidence-locked root cause for mobile networks. Founder Frutos Kamanzi." width="100%"></a>
 
 <p align="center">
   <a href="https://saano-io.pages.dev/"><img src="https://img.shields.io/badge/SAANO-Visit%20the%20site-F5A623?style=for-the-badge&labelColor=0B1426" alt="Visit the SAANO site"></a>
@@ -14,7 +14,7 @@
 
 > If a tool here saves you time, **[star SectorMap](https://github.com/saano-io/SectorMap)**, the free cell-list-to-sector-map tool, so other RF engineers can find it.
 
-<img src="case.svg" alt="One case, three days: send one file; day 1 first deviation, day 2 cause proven, day 3 written report with fix, rollback and checks. RWF 1,500,000 or USD 1,000." width="100%">
+<img src="case-festive.svg" alt="One case, three days: send one file; day 1 first deviation, day 2 cause proven, day 3 written report with fix, rollback and checks. RWF 1,500,000 or USD 1,000." width="100%">
 
 **[Fixed prices](https://saano-io.pages.dev/#prices):** root cause in 3 days RWF 1,500,000 (USD 1,000) · VoLTE and 3G switch-off pilot RWF 2,500,000 (USD 1,700) · energy baseline and MRV RWF 5,000,000 (USD 3,300) · 5G hands-on training RWF 2,000,000 (USD 1,300). Full toolkit RWF 300,000 a month in Rwanda, USD 200 outside, after a free 3-day trial code. [Field answers](https://saano-io.pages.dev/answers/) on VoLTE, EPS fallback, 5G registration and the 3G switch-off. Book: [The Evidence-Locked Telecom RCA Field Guide](https://leanpub.com/telecom-rca-field-guide) on Leanpub.
 
@@ -45,7 +45,7 @@
 | **QoS Return Check** | Monthly QoS return checked KPI by KPI before filing, with the francs at stake | [Run it](https://saano-io.pages.dev/tools/qos-return/) |
 | **Site Energy Baseline** | Measured energy and emissions baseline per site, fuel-loss sites flagged | [Run it](https://saano-io.pages.dev/tools/site-energy/) |
 
-<img src="domains.svg" alt="36 tools by domain: telecom 9, public services 7, banking and insurance 6, fraud and revenue 6, energy 5, ERP 3" width="100%">
+<img src="domains-festive.svg" alt="36 tools by domain: telecom 9, public services 7, banking and insurance 6, fraud and revenue 6, energy 5, ERP 3" width="100%">
 
 <details>
 <summary><b>All other sectors: payments, banking, insurance, utilities, transport, ERP (27 tools)</b></summary>
